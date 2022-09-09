@@ -1,5 +1,5 @@
 Ik ben deze deeltaak begonnen door een breakdown schets te maken die eruit ziet als volgt:  
-![IMG-5766](https://user-images.githubusercontent.com/112857131/189331452-2cf8f424-393f-4dc3-b71e-49d415308b87.jpg)
+<img src="https://user-images.githubusercontent.com/112857131/189331452-2cf8f424-393f-4dc3-b71e-49d415308b87.jpg" width="25%">
 
 Aan de hand van deze schets heb ik mijn site aangepast en heb ik de code toegevoegd als volgt:  
 ![image](https://user-images.githubusercontent.com/112857131/189333502-0bdf8723-3276-4e8b-88d0-04048b862100.png)
